@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jadhavruturaj51-maker.github.io/rutzstories/sitemap.xml
